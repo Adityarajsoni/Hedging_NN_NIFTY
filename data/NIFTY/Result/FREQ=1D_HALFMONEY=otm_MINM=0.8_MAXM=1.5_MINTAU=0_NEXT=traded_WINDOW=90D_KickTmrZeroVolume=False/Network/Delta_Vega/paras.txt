@@ -1,0 +1,10 @@
+
+
+The following is network setup.
+Date and time = 2026-12-05 11:52:04.588263
+Learning rate = 0.0001
+L2 regularization alpha = 0.001
+Output node activation = linear
+Nodes per layer = (30, 30)
+Number of training epochs = 200
+Feature set = ['delta_bs', '1_over_sqrt_tau', 'vega_n']

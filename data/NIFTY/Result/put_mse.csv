@@ -1,0 +1,22 @@
+2026-12-05 11:55:30.284634
+put_mse
+setup,FREQ=1D_HALFMONEY=otm_MINM=0.8_MAXM=1.5_MINTAU=0_NEXT=traded_WINDOW=90D_KickTmrZeroVolume=False,FREQ=1D_HALFMONEY=otm_MINM=0.8_MAXM=1.5_MINTAU=0_NEXT=traded_WINDOW=90D_KickTmrZeroVolume=False,FREQ=2D_HALFMONEY=otm_MINM=0.8_MAXM=1.5_MINTAU=0_NEXT=traded_WINDOW=90D_KickTmrZeroVolume=False,FREQ=2D_HALFMONEY=otm_MINM=0.8_MAXM=1.5_MINTAU=0_NEXT=traded_WINDOW=90D_KickTmrZeroVolume=False
+value,Absolute,%Change,Absolute,%Change
+Regression/No_Hedge,4.287,362.91,7.208,404.18
+Regression/BS_Benchmark,0.926,0.0,1.43,0.0
+Regression/Fixed_Constants,0.893,-3.6,1.412,-1.26
+Regression/Delta_only,0.983,6.15,1.437,0.52
+Regression/Vega_only,0.959,3.52,1.444,0.97
+Regression/Gamma_only,0.947,2.24,1.44,0.72
+Regression/Vanna_only,0.948,2.38,1.462,2.23
+Regression/Bias,0.968,4.57,1.453,1.61
+Regression/Delta_Gamma,0.996,7.51,1.443,0.94
+Regression/Delta_Vega,0.974,5.16,1.435,0.39
+Regression/Delta_Vanna,0.978,5.63,1.453,1.61
+Regression/Delta_Vega_Gamma,0.977,5.5,1.442,0.87
+Regression/Delta_Vega_Vanna,0.973,5.02,1.451,1.46
+Regression/Delta_Gamma_Vanna,0.99,6.92,1.456,1.81
+Regression/Delta_Vega_Gamma_Va,0.981,5.94,1.454,1.7
+Regression/Hull_White,0.987,6.6,1.449,1.32
+Regression/Hull_White_relaxed,0.989,6.76,1.452,1.56
+Network/Delta_Vega,1.026,10.82,1.452,1.57
